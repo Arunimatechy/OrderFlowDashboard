@@ -1,0 +1,36 @@
+export const fetchUsersAPI = async () => {
+  return [
+    { id: 1, name: "John", email: "john@test.com", status: "Active" },
+    { id: 2, name: "Emma", email: "emma@test.com", status: "Inactive" },
+    { id: 3, name: "Michael", email: "michael@test.com", status: "Active" },
+    { id: 4, name: "Sophia", email: "sophia@test.com", status: "Active" },
+    { id: 5, name: "Daniel", email: "daniel@test.com", status: "Inactive" },
+    { id: 6, name: "Olivia", email: "olivia@test.com", status: "Active" },
+    { id: 7, name: "James", email: "james@test.com", status: "Inactive" },
+    { id: 8, name: "Isabella", email: "isabella@test.com", status: "Active" },
+    { id: 9, name: "William", email: "william@test.com", status: "Active" },
+    { id: 10, name: "Ava", email: "ava@test.com", status: "Inactive" },
+
+    { id: 11, name: "Alexander", email: "alex@test.com", status: "Active" },
+    { id: 12, name: "Mia", email: "mia@test.com", status: "Inactive" },
+    { id: 13, name: "Benjamin", email: "ben@test.com", status: "Active" },
+    { id: 14, name: "Charlotte", email: "charlotte@test.com", status: "Active" },
+    { id: 15, name: "Elijah", email: "elijah@test.com", status: "Inactive" },
+    { id: 16, name: "Amelia", email: "amelia@test.com", status: "Active" },
+    { id: 17, name: "Lucas", email: "lucas@test.com", status: "Inactive" },
+    { id: 18, name: "Harper", email: "harper@test.com", status: "Active" },
+    { id: 19, name: "Henry", email: "henry@test.com", status: "Active" },
+    { id: 20, name: "Evelyn", email: "evelyn@test.com", status: "Inactive" },
+
+    { id: 21, name: "Sebastian", email: "sebastian@test.com", status: "Active" },
+    { id: 22, name: "Abigail", email: "abigail@test.com", status: "Inactive" },
+    { id: 23, name: "Jack", email: "jack@test.com", status: "Active" },
+    { id: 24, name: "Emily", email: "emily@test.com", status: "Active" },
+    { id: 25, name: "Owen", email: "owen@test.com", status: "Inactive" },
+    { id: 26, name: "Ella", email: "ella@test.com", status: "Active" },
+    { id: 27, name: "Aiden", email: "aiden@test.com", status: "Inactive" },
+    { id: 28, name: "Scarlett", email: "scarlett@test.com", status: "Active" },
+    { id: 29, name: "Matthew", email: "matthew@test.com", status: "Active" },
+    { id: 30, name: "Grace", email: "grace@test.com", status: "Inactive" },
+  ];
+};
