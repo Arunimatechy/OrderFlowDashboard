@@ -198,15 +198,29 @@ This project helped me strengthen:
 
 ## 📸 Screenshots
 
-### Dashboard
-_Add screenshot here_
+### 📊 Dashboard
 
-### Orders Page
-_Add screenshot here_
+![Dashboard](screenshot/dashboard.png)
 
-### Analytics Page
-_Add screenshot here_
+Overview of order statistics, revenue metrics, and business performance insights.
 
+---
+
+### 📦 Orders Page
+
+![Orders Page](screenshot/orders-page.png)
+
+Manage orders, update statuses, and view detailed order information.
+
+---
+
+### 📈 Analytics Page
+
+![Analytics Page](screenshot/analytics-page.png)
+
+Interactive charts and visual reports for revenue, orders, and performance tracking.
+
+---
 ---
 
 ## 🚀 Future Improvements
